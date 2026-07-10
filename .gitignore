@@ -1,0 +1,8 @@
+# cache de donnees brutes (regenere depuis l'API Deribit)
+*.csv
+
+# python
+__pycache__/
+*.pyc
+.venv/
+.ipynb_checkpoints/
